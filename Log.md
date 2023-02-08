@@ -3,4 +3,4 @@ Analysis of video platform
 Requirement analysis  
 Choose requirements for MVP (minimal viable product)  
 
-## Agenda 010/02:
+## Agenda 10/02:
