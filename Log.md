@@ -2,6 +2,10 @@
 
 
 
-*** Analysis of video platform
-*** Requirement analysis
-*** Choose requirements for MVP (minimal viable product)
+
+*** 
+Analysis of video platform
+*** 
+Requirement analysis
+*** 
+Choose requirements for MVP (minimal viable product)
