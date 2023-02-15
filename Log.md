@@ -15,3 +15,8 @@ Divide requirements in microservices
 Prioritize requirements  
 Make analysis diagrams  
 
+
+## Agenda 17/02:
+Refine domain model  
+Refine microservices  
+Begin design  
