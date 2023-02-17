@@ -20,3 +20,10 @@ Make analysis diagrams
 Refine domain model  
 Refine microservices  
 Begin design  
+
+
+## Agenda 22/02:
+Class diagram  
+Sequence diagram  
+Deployment diagram/Component diagram  
+
