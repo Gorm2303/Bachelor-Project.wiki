@@ -30,5 +30,5 @@ GUI design
 
 ## Agenda 24/02:
 Sequence diagram  
-Design API  
+Design APIs  
 Storage design tables and object storage  
