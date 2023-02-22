@@ -23,7 +23,12 @@ Begin design
 
 
 ## Agenda 22/02:
+Microservice diagram  
 Class diagram  
-Sequence diagram  
-Deployment diagram/Component diagram  
+GUI design  
 
+
+## Agenda 24/02:
+Sequence diagram  
+Design API  
+Storage design tables and object storage  
