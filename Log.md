@@ -7,7 +7,6 @@ Requirement analysis
 Analysis of video platform for finding more requirements for the platform  
 Choose requirements for MVP (minimal viable product)  
 Update the timeline  
-Choose requirements for the backlog and iterations   
 
 
 ## Agenda 15/02:
@@ -28,7 +27,12 @@ Class diagram
 GUI design  
 
 
-## Agenda 24/02:
-Sequence diagram  
+## Agenda 24/02:  
 Design APIs  
 Storage design tables and object storage  
+Setup GitHub Actions  
+
+
+## Agenda 1/03:  
+Insert backlog items  
+Sequence diagram
