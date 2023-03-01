@@ -35,5 +35,4 @@ Setup GitHub Actions
 
 ## Agenda 1/03:  
 Insert backlog items  
-Sequence diagram  
 Start implementation  
