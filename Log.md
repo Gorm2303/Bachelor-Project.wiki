@@ -1,9 +1,15 @@
+## Agenda 10/03
+Continue implementation from the backlog  
+Make a milestone  
+
+
 ## Agenda 08/03: 
 Continue implementation from the backlog
 
 
 ## Agenda 03/03: 
 Continue implementation from the backlog
+
 
 ## Agenda 01/03:  
 Insert backlog items  
