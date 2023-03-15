@@ -5,6 +5,7 @@ Iterate design
 
 
 ## Agenda 10/03
+Verify tests  
 Continue implementation from the backlog  
 
 
