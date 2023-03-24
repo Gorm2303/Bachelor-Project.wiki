@@ -1,11 +1,11 @@
 ## Agenda 24/03
 Implement new microservices  
-Do some debugging of video uploader  
+Do some debugging of video upload feature  
 
 
 ## Agenda 22/03
 Implement new microservices  
-Do some debugging of video uploader  
+Do some debugging of video upload feature  
 
 
 ## Agenda 17/03
