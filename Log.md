@@ -1,3 +1,8 @@
+## Agenda 31/03
+Make authentication and subscription website-wide  
+Walkthrough the backlog  
+
+
 ## Agenda 29/03
 Implement Nginx into web  
 Improve web video-uploading  
