@@ -1,3 +1,9 @@
+## Agenda 29/03
+Implement Nginx into web  
+Improve web video-uploading  
+Work on authentication and subscription  
+
+
 ## Agenda 24/03
 Implement new microservices  
 Do some debugging of video upload feature  
