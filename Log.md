@@ -3,7 +3,7 @@ Make a plan for the poster - 3 weeks left
 Make a plan for the report - 7 weeks left  
 Kubernetes or not?  
 More microservices or health and monitoring metrics for the ones we have?  
-Tests, tests, tests  
+Test, test, test  
 
 
 ## Agenda 31/03
