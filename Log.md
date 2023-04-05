@@ -1,5 +1,6 @@
 ## Agenda 12/04
 Make a plan for the poster - 3 weeks left  
+And have a demo in 3 weeks  
 Make a plan for the report - 7 weeks left  
 Kubernetes or not?  
 More microservices or health and monitoring metrics for the ones we have?  
