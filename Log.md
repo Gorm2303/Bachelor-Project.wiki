@@ -1,3 +1,10 @@
+## Agenda 12/04
+Make a plan for the poster - 3 weeks left  
+Make a plan for the report - 7 weeks left  
+Kubernetes or not?  
+More microservices or not?  
+
+
 ## Agenda 31/03
 Make authentication and subscription website-wide  
 Walkthrough the backlog  
