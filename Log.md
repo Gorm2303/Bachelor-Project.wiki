@@ -1,4 +1,5 @@
 ## Agenda 19/04
+Make Upload, Subscribtion and VideoList work.
 Make pull requests, merge them and the ones which already exists  
 Can we get all we have together and try it out?  
 Make a plan for the poster - 3 weeks left  
