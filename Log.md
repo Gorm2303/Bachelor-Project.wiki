@@ -1,5 +1,4 @@
-## Agenda 12/04
-Test, test, test  
+## Agenda 19/04
 Make pull requests, merge them and the ones which already exists  
 Can we get all we have together and try it out?  
 Make a plan for the poster - 3 weeks left  
@@ -7,6 +6,16 @@ And have a demo in 3 weeks
 Make a plan for the report - 7 weeks left  
 Kubernetes or not?  
 More microservices or health and monitoring metrics for the ones we have?  
+
+
+## Agenda 12/04
+Make pull requests, merge them and the ones which already exists  
+Can we get all we have together and try it out?  
+And have a demo in 3 weeks  
+
+
+## Agenda 12/04
+Test, test, test  
 
 
 ## Agenda 31/03
