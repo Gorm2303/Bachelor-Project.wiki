@@ -1,18 +1,23 @@
-## Agenda 19/04
-Make Upload, Subscribtion and VideoList work.  
-Make pull requests, merge them and the ones which already exists  
-Can we get all we have together and try it out?  
-Make a plan for the poster - 3 weeks left  
-And have a demo in 3 weeks  
-Make a plan for the report - 7 weeks left  
-Kubernetes or not?  
+## Agenda 26/04
+Make a plan for the poster - 1 weeks left  
+And have a demo in 1 weeks  
+Make a plan for the report - 5 weeks left  
+
+
+## Agenda 21/04
+Start building Kubernetes configuration  
 More microservices or health and monitoring metrics for the ones we have?  
 
 
-## Agenda 12/04
+## Agenda 19/04
+Make Upload, Subscription and VideoList work.  
 Make pull requests, merge them and the ones which already exists  
-Can we get all we have together and try it out?  
-And have a demo in 3 weeks  
+Get all we have together and try it out  
+
+
+## Agenda 14/04
+Solve merge conflicts  
+Debug  
 
 
 ## Agenda 12/04
