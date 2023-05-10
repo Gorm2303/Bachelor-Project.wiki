@@ -1,3 +1,12 @@
+## Agenda 05/05
+Last implementation day  
+Start on the report  
+
+
+## Agenda 03/05
+Software day
+
+
 ## Agenda 26/04
 Make a plan for the poster - 1 weeks left  
 And have a demo in 1 weeks  
